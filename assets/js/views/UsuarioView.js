@@ -1,80 +1,158 @@
 class UsuarioView {
     constructor() {
         this.container = $('#app-container');
+        this._editandoId = null;
     }
 
-    // Método principal para renderizar a tela inicial
     render() {
-        let self = this;
-
-        // Exibe um texto temporário informando como a página deve ser implementada, utilizando a classe UI
-        const aviso = UI.alert('A tela de usuários deve ser construída aqui, utilizando os componentes gerados pela classe UI.', 'warning');
-        self.container.html(aviso);
-
-        // ====================================================================================
-        // EXEMPLOS DE USO DA CLASSE UI (O candidato deve usar estes componentes para montar a tela)
-        // ====================================================================================
-        /*
-        // Exemplo Genérico: Criar um botão
-        const btnGenerico = UI.button('Texto do Botão', 'id-do-botao', 'btn btn-primary');
-
-        // Exemplo Genérico: Criar um select
-        const selectGenerico = UI.selectGroup('Rótulo do Select', 'id-select', [
-            { value: 'op1', text: 'Opção 1' },
-            { value: 'op2', text: 'Opção 2' }
+        // Toolbar: filtro + botão novo
+        const filtro = UI.selectGroup('Filtrar por status', 'filtro-ativo', [
+            { value: '', text: 'Todos' },
+            { value: 'true', text: 'Ativos' },
+            { value: 'false', text: 'Inativos' }
         ]);
 
-        // Exemplo Genérico: Criar uma tabela
-        const tabelaGenerica = UI.table('id-tabela', ['Coluna A', 'Coluna B', 'Coluna C']);
+        const btnNovo = UI.button('+ Novo Usuário', 'btn-novo', 'btn btn-primary');
 
-        // Exemplo Genérico: Criar inputs para formulário
-        const inputGenerico = UI.inputGroup('Rótulo', 'id-input', 'text', 'Texto de ajuda...');
-        
-        // Exemplo Genérico: Criar um modal
-        const formHtml = \`<form id="form-generico">\${inputGenerico}</form>\`;
-        const footerHtml = UI.button('Fechar', 'btn-fechar', 'btn btn-secondary" data-bs-dismiss="modal') + 
-                           UI.button('Ação', 'btn-acao', 'btn btn-primary');
-        const modalGenerico = UI.modal('id-modal', 'Título do Modal', formHtml, footerHtml);
+        const toolbar = `
+            <div class="d-flex align-items-end gap-3 mb-4">
+                <div style="min-width:200px">${filtro}</div>
+                <div class="mb-3">${btnNovo}</div>
+            </div>
+        `;
 
-        // Juntar os componentes criados e colocar na tela:
-        // this.container.html(selectGenerico + btnGenerico + tabelaGenerica + modalGenerico);
-        */
+        const tabela = UI.table('tabela-usuarios', ['ID', 'Nome', 'E-mail', 'Status', 'Ações']);
+
+        // Modal de cadastro/edição
+        const formBody = `
+            <div id="modal-alert"></div>
+            ${UI.inputGroup('Nome', 'input-nome', 'text', 'Nome completo')}
+            ${UI.inputGroup('E-mail', 'input-email', 'email', 'email@exemplo.com')}
+            ${UI.selectGroup('Status', 'input-ativo', [
+                { value: 'true', text: 'Ativo' },
+                { value: 'false', text: 'Inativo' }
+            ])}
+        `;
+
+        const footerModal =
+            UI.button('Cancelar', 'btn-modal-cancelar', 'btn btn-secondary" data-bs-dismiss="modal') +
+            UI.button('Salvar', 'btn-salvar', 'btn btn-primary');
+
+        const modal = UI.modal('modal-usuario', 'Usuário', formBody, footerModal);
+
+        this.container.html(toolbar + tabela + modal);
     }
-
-    // TODO: Implementar os métodos abaixo para controle da tela
 
     renderTable(usuarios) {
-        throw new Error("renderTable não implementado");
+        const tbody = $('#tabela-usuarios tbody');
+        tbody.empty();
+
+        if (!usuarios || usuarios.length === 0) {
+            tbody.html('<tr><td colspan="5" class="text-center text-muted">Nenhum usuário encontrado.</td></tr>');
+            return;
+        }
+
+        usuarios.forEach(u => {
+            const badge = u.ativo
+                ? '<span class="badge bg-success">Ativo</span>'
+                : '<span class="badge bg-secondary">Inativo</span>';
+
+            const btnEditar = UI.button('Editar', `btn-editar-${u.id}`, 'btn btn-sm btn-outline-primary btn-editar');
+            const btnInativar = u.ativo
+                ? UI.button('Inativar', `btn-inativar-${u.id}`, 'btn btn-sm btn-outline-danger btn-inativar')
+                : '';
+
+            tbody.append(`
+                <tr>
+                    <td>${u.id}</td>
+                    <td>${u.nome}</td>
+                    <td>${u.email}</td>
+                    <td>${badge}</td>
+                    <td class="d-flex gap-1">
+                        <span data-id="${u.id}">${btnEditar}</span>
+                        <span data-id="${u.id}">${btnInativar}</span>
+                    </td>
+                </tr>
+            `);
+        });
     }
 
-    openModal() {
-        throw new Error("openModal não implementado");
+    openModal(usuario = null) {
+        this._editandoId = usuario ? usuario.id : null;
+        $('#modal-alert').html('');
+
+        if (usuario) {
+            $('#modal-usuarioLabel').text('Editar Usuário');
+            this.setFormData(usuario);
+        } else {
+            $('#modal-usuarioLabel').text('Novo Usuário');
+            this.clearForm();
+        }
+
+        const modal = new bootstrap.Modal(document.getElementById('modal-usuario'));
+        modal.show();
     }
 
     closeModal() {
-        throw new Error("closeModal não implementado");
+        const modalEl = document.getElementById('modal-usuario');
+        const modal = bootstrap.Modal.getInstance(modalEl);
+        if (modal) modal.hide();
     }
 
     getFormData() {
-        throw new Error("getFormData não implementado");
+        return {
+            nome: $('#input-nome').val().trim(),
+            email: $('#input-email').val().trim(),
+            ativo: $('#input-ativo').val() === 'true'
+        };
     }
 
     setFormData(usuario) {
-        throw new Error("setFormData não implementado");
+        $('#input-nome').val(usuario.nome);
+        $('#input-email').val(usuario.email);
+        $('#input-ativo').val(String(usuario.ativo));
+    }
+
+    clearForm() {
+        $('#input-nome').val('');
+        $('#input-email').val('');
+        $('#input-ativo').val('true');
+    }
+
+    showModalAlert(mensagem, tipo = 'danger') {
+        $('#modal-alert').html(UI.alert(mensagem, tipo));
     }
 
     bindEvents(controller) {
-        // Exemplo: $('#btn-novo').on('click', () => controller.abrirNovoUsuario());
-        throw new Error("bindEvents não implementado");
+        // Botão novo usuário
+        this.container.on('click', '#btn-novo', () => controller.abrirNovoUsuario());
+
+        // Filtro
+        this.container.on('change', '#filtro-ativo', () => {
+            const val = $('#filtro-ativo').val();
+            const filtro = val === '' ? null : val === 'true';
+            controller.carregarUsuarios(filtro);
+        });
+
+        // Botão salvar no modal
+        this.container.on('click', '#btn-salvar', () => controller.salvarUsuario());
+
+        // Botões editar (delegação)
+        this.container.on('click', '.btn-editar', function () {
+            const id = $(this).closest('span[data-id]').data('id');
+            controller.abrirEdicaoUsuario(id);
+        });
+
+        // Botões inativar (delegação)
+        this.container.on('click', '.btn-inativar', function () {
+            const id = $(this).closest('span[data-id]').data('id');
+            if (confirm('Deseja inativar este usuário?')) {
+                controller.inativarUsuario(id);
+            }
+        });
     }
 
-    criarModais() {
-        // TODO: Criar e injetar os modais necessários na tela utilizando a classe UI
-        throw new Error("criarModais não implementado");
-    }
-
-    inicializarEventos(controller) {
-        // TODO: Vincular os eventos da interface (cliques de botões, formulários) aos métodos do controller
-        throw new Error("inicializarEventos não implementado");
-    }
+    // Mantidos para compatibilidade com a estrutura original
+    criarModais() { /* modais já criados no render() */ }
+    inicializarEventos(controller) { this.bindEvents(controller); }
 }

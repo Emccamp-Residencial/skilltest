@@ -10,7 +10,8 @@
 <body>
     <div class="container mt-5">
         <h1 class="mb-4">Gerenciamento de Usuários</h1>
-        
+                    <button id="btn-tema" class="btn btn-outline-secondary">🌙 Tema Escuro</button>
+
         <!-- O candidato deverá preencher a tela aqui com os componentes gerados pela classe UI -->
         <div id="app-container">
             <!-- Example: Toolbar (filters, add button), Table, Modals -->
@@ -28,5 +29,23 @@
     <script src="assets/js/views/UsuarioView.js"></script>
     <script src="assets/js/controllers/UsuarioController.js"></script>
     <script src="assets/js/app.js"></script>
+	
+	    <script>
+        const html = document.documentElement;
+        const btn = document.getElementById('btn-tema');
+
+        // Recupera preferência salva
+        const temaSalvo = localStorage.getItem('tema') || 'light';
+        html.setAttribute('data-bs-theme', temaSalvo);
+        btn.textContent = temaSalvo === 'dark' ? '☀️ Tema Claro' : '🌙 Tema Escuro';
+
+        btn.addEventListener('click', () => {
+            const atual = html.getAttribute('data-bs-theme');
+            const novo = atual === 'dark' ? 'light' : 'dark';
+            html.setAttribute('data-bs-theme', novo);
+            localStorage.setItem('tema', novo);
+            btn.textContent = novo === 'dark' ? '☀️ Tema Claro' : '🌙 Tema Escuro';
+        });
+    </script>
 </body>
 </html>

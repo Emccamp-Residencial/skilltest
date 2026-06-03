@@ -1,17 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Workspace\\skilltest\\SkillTestApi\\",
+  "WorkspaceRootPath": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\workspace\\skilltest\\skilltestapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\users\\caio\\documents\\testeemccamp\\skilltest\\skilltestapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\users\\caio\\documents\\testeemccamp\\skilltest\\skilltestapi\\skilltestapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|solutionrelative:skilltestapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\users\\caio\\documents\\testeemccamp\\skilltest\\skilltestapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\users\\caio\\documents\\testeemccamp\\skilltest\\skilltestapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|solutionrelative:controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\workspace\\skilltest\\skilltestapi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\users\\caio\\documents\\testeemccamp\\skilltest\\skilltestapi\\.telemetry_config||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|solutionrelative:.telemetry_config||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\users\\caio\\documents\\testeemccamp\\skilltest\\skilltestapi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\workspace\\skilltest\\skilltestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\users\\caio\\documents\\testeemccamp\\skilltest\\skilltestapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|c:\\users\\caio\\documents\\testeemccamp\\skilltest\\skilltestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71C92501-DFCA-F038-FCCE-BB551495485F}|SkillTestApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -22,45 +42,126 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Usuario.cs",
-              "DocumentMoniker": "C:\\Workspace\\skilltest\\SkillTestApi\\Models\\Usuario.cs",
-              "RelativeDocumentMoniker": "Models\\Usuario.cs",
-              "ToolTip": "C:\\Workspace\\skilltest\\SkillTestApi\\Models\\Usuario.cs",
-              "RelativeToolTip": "Models\\Usuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T07:02:25.72Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "UsuariosController.cs",
-              "DocumentMoniker": "C:\\Workspace\\skilltest\\SkillTestApi\\Controllers\\UsuariosController.cs",
-              "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
-              "ToolTip": "C:\\Workspace\\skilltest\\SkillTestApi\\Controllers\\UsuariosController.cs",
-              "RelativeToolTip": "Controllers\\UsuariosController.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAgwA0AAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T07:00:50.183Z",
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-03T04:00:24.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SkillTestApi.http",
+              "DocumentMoniker": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\SkillTestApi.http",
+              "RelativeDocumentMoniker": "SkillTestApi.http",
+              "ToolTip": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\SkillTestApi.http",
+              "RelativeToolTip": "SkillTestApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-03T03:58:00.799Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Workspace\\skilltest\\SkillTestApi\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Workspace\\skilltest\\SkillTestApi\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-03T03:57:55.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": ".telemetry_config",
+              "DocumentMoniker": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\.telemetry_config",
+              "RelativeDocumentMoniker": ".telemetry_config",
+              "ToolTip": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\.telemetry_config",
+              "RelativeToolTip": ".telemetry_config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-03T02:43:48.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T07:00:07.921Z",
+              "WhenOpened": "2026-06-03T02:31:38.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T02:10:11.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T02:14:46.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Caio\\Documents\\testeEmccamp\\skilltest\\SkillTestApi\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:00:50.183Z",
               "EditorCaption": ""
             }
           ]

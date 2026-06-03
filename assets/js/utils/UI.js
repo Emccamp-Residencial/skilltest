@@ -1,3 +1,4 @@
+
 class UI {
     // Retorna o HTML de um botão do Bootstrap
     static button(text, id, classes = 'btn btn-primary') {

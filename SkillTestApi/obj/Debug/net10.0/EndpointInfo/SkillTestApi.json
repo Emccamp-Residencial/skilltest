@@ -6,7 +6,7 @@
   },
   "servers": [
     {
-      "url": "https://localhost:7072"
+      "url": "https://localhost:7198"
     },
     {
       "url": "http://localhost:5187"

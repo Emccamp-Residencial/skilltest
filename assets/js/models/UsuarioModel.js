@@ -1,29 +1,52 @@
 class UsuarioModel {
     constructor() {
-        // Altere a porta caso o Kestrel inicie em uma porta diferente
-        this.apiUrl = 'https://localhost:7198/api/usuarios'; // Ajuste conforme porta gerada (ex: 5001, 7000)
+        this.apiUrl = 'https://localhost:7198/api/usuarios';
     }
 
-    // TODO: Implementar métodos para se comunicar com a API
-    
     obterUsuarios(filtroAtivo = null) {
-        // Exemplo: usar fetch para buscar dados da API
-        throw new Error("obterUsuarios não implementado");
+        let url = this.apiUrl;
+        if (filtroAtivo !== null) {
+            url += `?ativo=${filtroAtivo}`;
+        }
+        return fetch(url).then(res => {
+            if (!res.ok) throw new Error('Erro ao listar usuários');
+            return res.json();
+        });
     }
 
     obterUsuario(id) {
-        throw new Error("obterUsuario não implementado");
+        return fetch(`${this.apiUrl}/${id}`).then(res => {
+            if (!res.ok) throw new Error('Usuário não encontrado');
+            return res.json();
+        });
     }
 
     criarUsuario(usuario) {
-        throw new Error("criarUsuario não implementado");
+        return fetch(this.apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(usuario)
+        }).then(res => {
+            if (!res.ok) throw new Error('Erro ao criar usuário');
+            return res.json();
+        });
     }
 
     atualizarUsuario(id, usuario) {
-        throw new Error("atualizarUsuario não implementado");
+        return fetch(`${this.apiUrl}/${id}`, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(usuario)
+        }).then(res => {
+            if (!res.ok) throw new Error('Erro ao atualizar usuário');
+        });
     }
 
     excluirUsuario(id) {
-        throw new Error("excluirUsuario não implementado");
+        return fetch(`${this.apiUrl}/${id}`, {
+            method: 'DELETE'
+        }).then(res => {
+            if (!res.ok) throw new Error('Erro ao inativar usuário');
+        });
     }
 }
